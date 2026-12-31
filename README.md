@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Henry White, spelled out in maritime signal flags. Mac apps, study games, debate tools, and websites people use." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Henry White. Mac apps, study games, debate tools, and websites people use." width="100%">
 </picture>
 
 I'm a high school student in Florida. I build things for what I'm already doing: debate, networking competitions, physics, and the groups I'm part of. I also co-founded Citadel Digital Solutions, a web development and business automation company, and I'm CompTIA Security+ certified.
