@@ -30,10 +30,10 @@ A networking trivia game where the obvious answer barely sinks and the rare one 
 <a href="https://hwfl850.github.io/deep-packet/">Play it</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/hwfl850/debate-swarm"><img src="assets/debate-swarm.webp" alt="A debate flow with affirmative arguments in rows and rounds in columns" width="100%"></a>
-<h3><a href="https://github.com/hwfl850/debate-swarm">debate-swarm</a></h3>
-AI agents argue both sides of a bill, then a judge that took no part picks the three arguments that survived.<br><br>
-<a href="https://hwfl850.github.io/debate-swarm/demo/">See a sample flow</a>
+<a href="https://github.com/hwfl850/claude-dj"><img src="assets/claude-dj.webp" alt="claude-dj mixing two sample songs, with lanes showing which song's vocals, melody, bass and drums are playing" width="100%"></a>
+<h3><a href="https://github.com/hwfl850/claude-dj">claude-dj</a></h3>
+Claude DJs your own songs live on a Mac. It splits them into vocals, melody, bass and drums, then mixes the parts on the beat.<br><br>
+<a href="https://github.com/hwfl850/claude-dj#install">Set it up</a>
 </td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@ Draw bus, mesh and star networks, get scored, then break a cable and see what go
 </tr>
 </table>
 
-**Also out there:** [Lantern Table](https://hwfl850.github.io/tienlen/), online Tien Len with friends or bots. [Debate Tabulator](https://github.com/hwfl850/debatetabulator), a tournament in a single HTML file. [Troop 3 Pensacola](https://troop3pensacola.org), a site its leaders can edit without touching code. [Tiger Debate Camp](https://tigerdebate.com), the debate program I founded.
+**Also out there:** [debate-swarm](https://hwfl850.github.io/debate-swarm/demo/), AI agents that argue both sides of a bill in front of a judge. [Lantern Table](https://hwfl850.github.io/tienlen/), online Tien Len with friends or bots. [Debate Tabulator](https://github.com/hwfl850/debatetabulator), a tournament in a single HTML file. [Troop 3 Pensacola](https://troop3pensacola.org), a site its leaders can edit without touching code. [Tiger Debate Camp](https://tigerdebate.com), the debate program I founded.
 
 ## Today's dive
 
