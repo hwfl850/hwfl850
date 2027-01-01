@@ -59,19 +59,19 @@ Draw bus, mesh and star networks, get scored, then break a cable and see what go
 A new question from Deep Packet every day. Common answers float, rare ones sink.
 
 <!-- dive:start -->
-> **Name a step, role, or document in a change management process.**
+> **Name an application protocol that normally runs over TCP.**
 
 <details>
 <summary>Got one? See how deep it goes</summary>
 
 | Depth | Points | Answers |
 | --- | --- | --- |
-| Broadcast | 10 | Change request, Approval, Rollback plan, Documentation |
-| Too Clever | 15 | CAB |
-| Unicast | 30 | Maintenance window, Risk assessment, Testing, Standard change, Normal change, Emergency change |
-| Rare Packet | 60 | Change freeze, Change log, Purpose of change, Change calendar, Configuration management database, Version control |
-| Deep Packet | 85 | Change model, Configuration item, Pilot, Separation of duties, Change authority |
-| One in a Gigabit | 100 | ECAB<br><sub>A smaller subset of the CAB that can approve emergency changes quickly when the full board can't meet</sub> |
+| Broadcast | 10 | HTTP, HTTPS, SSH, FTP |
+| Too Clever | 15 | BGP |
+| Unicast | 30 | SMTP, Telnet, POP3, IMAP, RDP, SMB |
+| Rare Packet | 60 | PostgreSQL, iSCSI, NFS, XMPP, IRC, MQTT |
+| Deep Packet | 85 | Diameter, DNP3, gRPC |
+| One in a Gigabit | 100 | NETCONF<br><sub>Runs over SSH on TCP 830; YANG-modeled configs with candidate datastore and commit</sub> |
 
 </details>
 <!-- dive:end -->
