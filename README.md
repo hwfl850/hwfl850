@@ -59,19 +59,19 @@ Draw bus, mesh and star networks, get scored, then break a cable and see what go
 A new question from Deep Packet every day. Common answers float, rare ones sink.
 
 <!-- dive:start -->
-> **Name an application protocol that normally runs over TCP.**
+> **Name a type of firewall or firewall technology.**
 
 <details>
 <summary>Got one? See how deep it goes</summary>
 
 | Depth | Points | Answers |
 | --- | --- | --- |
-| Broadcast | 10 | HTTP, HTTPS, SSH, FTP |
-| Too Clever | 15 | BGP |
-| Unicast | 30 | SMTP, Telnet, POP3, IMAP, RDP, SMB |
-| Rare Packet | 60 | PostgreSQL, iSCSI, NFS, XMPP, IRC, MQTT |
-| Deep Packet | 85 | Diameter, DNP3, gRPC |
-| One in a Gigabit | 100 | NETCONF<br><sub>Runs over SSH on TCP 830; YANG-modeled configs with candidate datastore and commit</sub> |
+| Broadcast | 10 | Packet filtering firewall, Stateful firewall, NGFW, Host-based firewall |
+| Too Clever | 15 | WAF |
+| Unicast | 30 | Proxy firewall, Network-based firewall, UTM, Cloud firewall, Virtual firewall, Screened subnet |
+| Rare Packet | 60 | Bastion host, Screened host, Dual-homed firewall, Three-legged firewall, Transparent firewall, ufw |
+| Deep Packet | 85 | Reflexive ACL, CBAC, Deep packet inspection, Air-gapped network, Database firewall |
+| One in a Gigabit | 100 | Circuit-level gateway<br><sub>Works at the session layer (layer 5), validating the TCP handshake and then relaying without inspecting packets, e.g. a SOCKS proxy</sub> |
 
 </details>
 <!-- dive:end -->
